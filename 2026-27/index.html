@@ -168,6 +168,13 @@ button { font: inherit; color: inherit; }
 .tm ul li::before { content: "\201C"; }
 .tm ul li::after { content: "\201D"; }
 
+/* Heads up */
+.spotlight { background: var(--pine); color: var(--pine-ink); border-radius: var(--radius); padding: 20px; display: grid; gap: 10px; }
+.spotlight .eyebrow { color: var(--pine-2); }
+.spotlight h2 { font-size: 1.3rem; }
+.spot-body { display: grid; gap: 10px; }
+.spot-body p { max-width: 62ch; }
+
 /* Coming up */
 .list { background: var(--panel); border-radius: var(--radius); padding: 6px; display: grid; gap: 4px; }
 .row { display: grid; grid-template-columns: 96px 1fr; gap: 14px; align-items: start; padding: 12px 14px; border-radius: 13px; background: var(--panel-soft); }
@@ -311,6 +318,12 @@ details[open] > summary::after { content: "\2212"; }
       <div class="week-row"><span class="k">Assessments</span><div id="assess" class="assess"></div></div>
       <div class="week-row todo" id="todo-row"><span class="k">Do this</span><p id="todo"></p></div>
     </div>
+  </section>
+
+  <section class="spotlight" id="spotlight" aria-labelledby="spot-h" hidden>
+    <span class="eyebrow">Heads up</span>
+    <h2 id="spot-h"></h2>
+    <div id="spot-body" class="spot-body"></div>
   </section>
 
   <section class="section" aria-labelledby="coming-h">
@@ -491,6 +504,13 @@ details[open] > summary::after { content: "\2212"; }
       $("tm-grid").append(d);
     });
     $("tm-section").hidden = false;
+  }
+
+  // Heads up card
+  if (C.spotlight && C.spotlight.title) {
+    $("spot-h").textContent = C.spotlight.title;
+    (C.spotlight.body || []).forEach((t) => $("spot-body").append(el("p", null, t)));
+    $("spotlight").hidden = false;
   }
 
   // Unit card

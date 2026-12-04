@@ -485,7 +485,7 @@ details[open] > summary::after { content: "\2212"; }
     const box = $("thinking");
     const txt = el("div");
     txt.append(el("b", null, focus.name + ". "), document.createTextNode(C.thisWeek.thinkingNote || ""));
-    txt.append(el("span", "try", "Try asking: \u201C" + focus.questions[0] + "\u201D"));
+    txt.append(el("span", "try", "Try asking: \u201C" + (C.thisWeek.thinkingAsk || focus.questions[0]) + "\u201D"));
     box.append(tmIcon(focus), txt);
     $("think-row").hidden = false;
   }

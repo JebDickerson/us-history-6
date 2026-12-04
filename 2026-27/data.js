@@ -75,7 +75,7 @@ window.CLASS = {
     title: "Why the Socratic Seminar matters",
     body: [
       "This is a vital week. The Socratic Seminar (Wednesday 12/9 for A Day, Thursday 12/10 for B Day) only works as a collaborative conversation, so I really need every student in class that day.",
-      "All unit, we've looked at the colonies through the lens of success and failure, but with nuance: every colony succeeded in some ways and fell short in others, and someone always paid a price. Take Pennsylvania. It championed religious tolerance, and William Penn set out to live alongside the Lenape with cooperation and kindness. Those were real successes, though even that cooperation cost the Lenape something. Pennsylvania also failed: after Penn died, his son Thomas used the Walking Purchase to manipulate the Lenape and take far more land than was agreed to, and indentured servants and enslaved people labored in the Middle Colonies. Indigenous and enslaved people paid a huge price.",
+      "All unit, we've looked at the colonies through the lens of success and failure, but with nuance: every colony succeeded in some ways and fell short in others, and someone always paid a price.",
       "The seminar is students' chance to show they can talk about their own colony the same way. We need them here for it."
     ]
   },
@@ -84,8 +84,10 @@ window.CLASS = {
   thisWeek: {
     learning: "We're moving through the three colonial regions: New England, the Middle Colonies, and the Southern Colonies, and how they depended on each other.",
     // The thinking move we're leaning on right now. Must match a name in thinkingMoves below.
-    thinking: "Capturing the Heart & Forming Conclusions",
-    thinkingNote: "Boiling a lesson down to what matters most: choosing the sentence, phrase, and word that capture a reading, and writing a headline for what happened at Roanoke and Jamestown.",
+    thinking: "Uncovering Complexity & Going Deeply",
+    thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",
+    // Which of the move's two poster questions to suggest (optional; defaults to the first).
+    thinkingAsk: "What's missing from the simple version?",
     // One thing families can do. null if there's nothing this week.
     todo: "Please check that your student has finished the Colonial Regions Chart and has read and thoroughly marked up the evidence file for their assigned colony. Both are due Monday 12/7 (A Day) / Tuesday 12/8 (B Day), count as a formative, and are their prep for the Socratic Seminar."
   },

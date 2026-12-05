@@ -28,7 +28,7 @@ window.CLASS = {
   pretendToday: null,
 
   // The day of the most recent update. Shown at the top of the page.
-  updated: "2026-11-27",
+  updated: "2026-12-04",
 
   // The year's units, in order. Shown as the route across the top.
   units: ["Geography", "Indigenous Americans", "European Exploration", "Colonial America",
@@ -69,14 +69,27 @@ window.CLASS = {
     next: "Unit 5, Revolution."
   },
 
+  // Optional "Heads up" card right under This week. Use it when something needs real
+  // emphasis; set to null when there's nothing to feature.
+  spotlight: {
+    title: "Why the Socratic Seminar matters",
+    body: [
+      "This is a vital week. The Socratic Seminar (Wednesday 12/9 for A Day, Thursday 12/10 for B Day) only works as a collaborative conversation, so I really need every student in class that day.",
+      "All unit, we've looked at the colonies through the lens of success and failure, but with nuance: every colony succeeded in some ways and fell short in others, and someone always paid a price.",
+      "The seminar is students' chance to demonstrate their understanding while engaging in a thoughtful, academic conversation. It's a powerful assessment, but it only works if students are present and well prepared."
+    ]
+  },
+
   // The "This week" block at the top. Keep each to a sentence.
   thisWeek: {
-    learning: "We're moving through the three colonial regions: New England, the Middle Colonies, and the Southern Colonies, and how they depended on each other.",
+    learning: "We are coming to the end of our Colonial America unit. The next week and a half will have us finishing up all summatives, and our unit will end in line with the start of winter break.",
     // The thinking move we're leaning on right now. Must match a name in thinkingMoves below.
-    thinking: "Capturing the Heart & Forming Conclusions",
-    thinkingNote: "Boiling a lesson down to what matters most: choosing the sentence, phrase, and word that capture a reading, and writing a headline for what happened at Roanoke and Jamestown.",
+    thinking: "Uncovering Complexity & Going Deeply",
+    thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",
+    // Which of the move's two poster questions to suggest (optional; defaults to the first).
+    thinkingAsk: "In what ways was your colony successful, and who benefited?",
     // One thing families can do. null if there's nothing this week.
-    todo: "It's a busy time of year and travel is likely, but the weeks before winter break are packed, with both Unit 4 summatives before we leave. Please help your student be in class every day. If they do miss, everything is posted in Schoology, and they're expected to check it and do the learning they missed."
+    todo: "Please check that your student has finished the Colonial Regions Chart and has read and thoroughly marked up the evidence file for their assigned colony. Both are due on our first meeting together this week, count as a formative, and are their prep for the Socratic Seminar."
   },
 
   // Dates. Once a date passes it moves to "Past dates" on its own.
@@ -99,8 +112,12 @@ window.CLASS = {
     { type: "no-school", title: "Thanksgiving break",
       note: "No school Wednesday 11/25 through Friday 11/27.",
       date: "2026-11-25", added: "2026-11-14" },
-    { type: "minor", title: "Vocab & Map",
-      a: "2026-12-11", b: "2026-12-14", was: { a: "2026-12-07", b: "2026-12-08" }, added: "2026-11-14" },
+    { type: "formative", title: "Colonial Regions Chart + evidence file markup due",
+      note: "The completed chart and a thorough markup of the evidence file for their assigned colony. Together they count as a formative.",
+      a: "2026-12-07", b: "2026-12-08", added: "2026-12-04" },
+    { type: "minor", title: "Map quiz",
+      note: "Now a map quiz on our last class day before winter break.",
+      a: "2026-12-17", b: "2026-12-18", was: { a: "2026-12-11", b: "2026-12-14" }, added: "2026-11-14" },
     { type: "formative", title: "Mystery Colony practice",
       a: "2026-12-11", b: "2026-12-14", was: { a: "2026-12-07", b: "2026-12-08" }, added: "2026-11-14" },
     { type: "summative", title: "Mystery Colony",
@@ -110,6 +127,7 @@ window.CLASS = {
       note: "Sketchbooks are always due the day of the unit's major summative.",
       a: "2026-12-15", b: "2026-12-16", was: { a: "2026-12-09", b: "2026-12-10" }, added: "2026-11-14" },
     { type: "summative", title: "Socratic Seminar",
+      note: "Four colonies, discussed one at a time. Each student is assigned one, and when their colony is up, everyone assigned to it discusses it together in the fishbowl.",
       a: "2026-12-09", b: "2026-12-10", was: { a: "2026-12-15", b: "2026-12-16" }, added: "2026-11-14" },
     { type: "no-school", title: "Winter break",
       note: "No school Monday 12/21 through Friday 1/1.",
@@ -120,6 +138,19 @@ window.CLASS = {
   // The first photo is shown large; any others go in a row underneath.
   // The newest week shows in full; older weeks fold into "Earlier weeks."
   posts: [
+    {
+      week: "2026-11-30",
+      added: "2026-12-05",
+      title: "Failure, success, or both?",
+      text: "Each colonial region started with a vote: where does it belong between failure and success? New England's votes clustered around \"mixed,\" and Pennsylvania split the room. Also pictured: the first page of the Massachusetts Bay evidence file, with the markup key students are using to get ready for the seminar.",
+      photos: [
+        { src: "photos/evidence-file-mass-bay.jpg", caption: "An evidence file and its markup key: S for success, P for a price paid, a star for the strongest evidence" },
+        { src: "photos/pennsylvania-scale.jpg",     caption: "Where does Pennsylvania belong? The votes split the room" },
+        { src: "photos/new-england-scale.jpg",      caption: "New England's votes clustered around \"mixed\"" }
+      ],
+      ask: "In what ways did your colony fall short, and who paid the price?",
+      listenFor: "Specific people and specific costs from their evidence file, not just \"it was bad.\" Bonus if they can name a success and a price that are connected, like the land that made a colony rich and the Indigenous people who lost it."
+    },
     {
       week: "2026-11-23",
       added: "2026-11-27",

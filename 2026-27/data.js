@@ -76,7 +76,7 @@ window.CLASS = {
     body: [
       "This is a vital week. The Socratic Seminar (Wednesday 12/9 for A Day, Thursday 12/10 for B Day) only works as a collaborative conversation, so I really need every student in class that day.",
       "All unit, we've looked at the colonies through the lens of success and failure, but with nuance: every colony succeeded in some ways and fell short in others, and someone always paid a price.",
-      "The seminar is students' chance to show they can talk about their own colony the same way. We need them here for it."
+      "The seminar is students' chance to demonstrate their understanding while engaging in a thoughtful, academic conversation. It's a powerful assessment, but it only works if students are present and well prepared."
     ]
   },
 
@@ -89,7 +89,7 @@ window.CLASS = {
     // Which of the move's two poster questions to suggest (optional; defaults to the first).
     thinkingAsk: "In what ways was your colony successful, and who benefited?",
     // One thing families can do. null if there's nothing this week.
-    todo: "Please check that your student has finished the Colonial Regions Chart and has read and thoroughly marked up the evidence file for their assigned colony. Both are due Monday 12/7 (A Day) / Tuesday 12/8 (B Day), count as a formative, and are their prep for the Socratic Seminar."
+    todo: "Please check that your student has finished the Colonial Regions Chart and has read and thoroughly marked up the evidence file for their assigned colony. Both are due on our first meeting together this week, count as a formative, and are their prep for the Socratic Seminar."
   },
 
   // Dates. Once a date passes it moves to "Past dates" on its own.

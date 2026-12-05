@@ -87,7 +87,7 @@ window.CLASS = {
     thinking: "Uncovering Complexity & Going Deeply",
     thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",
     // Which of the move's two poster questions to suggest (optional; defaults to the first).
-    thinkingAsk: "What's missing from the simple version?",
+    thinkingAsk: "In what ways was your colony successful, and who benefited?",
     // One thing families can do. null if there's nothing this week.
     todo: "Please check that your student has finished the Colonial Regions Chart and has read and thoroughly marked up the evidence file for their assigned colony. Both are due Monday 12/7 (A Day) / Tuesday 12/8 (B Day), count as a formative, and are their prep for the Socratic Seminar."
   },
@@ -138,6 +138,17 @@ window.CLASS = {
   // The first photo is shown large; any others go in a row underneath.
   // The newest week shows in full; older weeks fold into "Earlier weeks."
   posts: [
+    {
+      week: "2026-11-30",
+      added: "2026-12-05",
+      title: "Failure, success, or both?",
+      text: "Each colonial region started with a vote: where does it belong between failure and success? New England's votes clustered around \"mixed,\" and Pennsylvania split the room. Also pictured: the first page of the Massachusetts Bay evidence file, with the markup key students are using to get ready for the seminar.",
+      photos: [
+        { src: "photos/evidence-file-mass-bay.jpg", caption: "An evidence file and its markup key: S for success, P for a price paid, a star for the strongest evidence" },
+        { src: "photos/pennsylvania-scale.jpg",     caption: "Where does Pennsylvania belong? The votes split the room" },
+        { src: "photos/new-england-scale.jpg",      caption: "New England's votes clustered around \"mixed\"" }
+      ]
+    },
     {
       week: "2026-11-23",
       added: "2026-11-27",

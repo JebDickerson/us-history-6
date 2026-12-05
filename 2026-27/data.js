@@ -147,7 +147,9 @@ window.CLASS = {
         { src: "photos/evidence-file-mass-bay.jpg", caption: "An evidence file and its markup key: S for success, P for a price paid, a star for the strongest evidence" },
         { src: "photos/pennsylvania-scale.jpg",     caption: "Where does Pennsylvania belong? The votes split the room" },
         { src: "photos/new-england-scale.jpg",      caption: "New England's votes clustered around \"mixed\"" }
-      ]
+      ],
+      ask: "In what ways did your colony fall short, and who paid the price?",
+      listenFor: "Specific people and specific costs from their evidence file, not just \"it was bad.\" Bonus if they can name a success and a price that are connected, like the land that made a colony rich and the Indigenous people who lost it."
     },
     {
       week: "2026-11-23",

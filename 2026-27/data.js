@@ -82,7 +82,7 @@ window.CLASS = {
 
   // The "This week" block at the top. Keep each to a sentence.
   thisWeek: {
-    learning: "We're moving through the three colonial regions: New England, the Middle Colonies, and the Southern Colonies, and how they depended on each other.",
+    learning: "We are coming to the end of our Colonial America unit. The next week and a half will have us finishing up all summatives, and our unit will end in line with the start of winter break.",
     // The thinking move we're leaning on right now. Must match a name in thinkingMoves below.
     thinking: "Uncovering Complexity & Going Deeply",
     thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",

@@ -60,9 +60,11 @@ week" or "skip" are all fine. Show the relevant current content from `data.js` w
   and fill in that unit's name in `units`. Terms can be `{ term, def }` to show a definition on
   tap; if he sends colleagues' vocab slides, use their definitions and flag any you change.
 - Work on a branch named like `update-nov-16`, never directly on `main`. `main` is the live site.
-- Before publishing, show a short summary of what's changing and a clickable preview: publish a
-  private Artifact of the draft (strip the doctype/html/head/body wrapper, title it "Class Page
-  Draft", include `data.js` and the photos). He isn't a GitHub user; all review happens in chat.
+- Before publishing, show a short summary of what's changing and a working preview. Build one
+  self-contained HTML file (inline `data.js` with photos as base64 data URIs, inline
+  `school-days.json` in place of the fetch, drop the visit counter, title "Class Page Draft")
+  and send it with SendUserFile (display "render"). Artifact links don't open for him. He isn't
+  a GitHub user; all review happens in chat.
 - When he says "publish" or "yes", merge the branch into `main`, push, and delete the branch.
 
 ## After pushing

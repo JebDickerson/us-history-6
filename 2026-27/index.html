@@ -31,6 +31,7 @@
   --ink-2: #6b6052;
   --line: #d9c9b1;
   --chip-bg: #fffaf2;
+  --graded: #6b3fa0;
   --shadow: 0 1px 0 rgba(60, 40, 20, .06);
   --font: "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius: 18px;
@@ -39,7 +40,7 @@
   :root {
     --bg: #1d1a16; --panel: #2a251f; --panel-soft: #24201b; --sage: #26301f; --sage-ink: #b5cf98;
     --ember: #e38a5c; --ember-soft: #3d2a1f; --pine: #2f3a29; --pine-ink: #eef2e6; --pine-2: #c9dbb0;
-    --ink: #f1e8da; --ink-2: #b4a793; --line: #3d362d; --chip-bg: #1f1b17; --shadow: none;
+    --ink: #f1e8da; --ink-2: #b4a793; --line: #3d362d; --chip-bg: #1f1b17; --graded: #c9a6f0; --shadow: none;
     color-scheme: dark;
   }
 }
@@ -167,6 +168,9 @@ button { font: inherit; color: inherit; }
 .tm ul { margin: 0; padding: 0 0 14px 46px; list-style: none; display: grid; gap: 4px; font-size: .93rem; color: var(--ink-2); }
 .tm ul li::before { content: "\201C"; }
 .tm ul li::after { content: "\201D"; }
+
+.graded { font-weight: 700; color: var(--graded); }
+.spotlight .graded { color: #e2cdfa; }
 
 /* Heads up */
 .spotlight { background: var(--pine); color: var(--pine-ink); border-radius: var(--radius); padding: 20px; display: grid; gap: 10px; }
@@ -401,6 +405,19 @@ details[open] > summary::after { content: "\2212"; }
   if (!C) return;
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  // Graded events (formative, minor summative, major summative) stand out wherever they're mentioned.
+  const GRADED_RE = /\b(major summatives?|minor summatives?|formatives?|summatives?)\b/gi;
+  const rich = (node, text) => {
+    let last = 0;
+    String(text).replace(GRADED_RE, (m, _g, i) => {
+      if (i > last) node.append(document.createTextNode(text.slice(last, i)));
+      node.append(el("strong", "graded", m));
+      last = i + m.length;
+    });
+    if (last < text.length) node.append(document.createTextNode(text.slice(last)));
+    return node;
+  };
+  const elr = (tag, cls, text) => rich(el(tag, cls), text);
 
   // ---- Dates ----
   const day = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
@@ -464,8 +481,8 @@ details[open] > summary::after { content: "\2212"; }
   if (!C.units || !C.units.length) $("route").hidden = true;
 
   // This week
-  $("learning").textContent = C.thisWeek.learning;
-  if (C.thisWeek.todo) $("todo").textContent = C.thisWeek.todo; else $("todo-row").hidden = true;
+  rich($("learning"), C.thisWeek.learning);
+  if (C.thisWeek.todo) rich($("todo"), C.thisWeek.todo); else $("todo-row").hidden = true;
 
   // Thinking moves
   const ICONS = {
@@ -509,7 +526,7 @@ details[open] > summary::after { content: "\2212"; }
   // Heads up card
   if (C.spotlight && C.spotlight.title) {
     $("spot-h").textContent = C.spotlight.title;
-    (C.spotlight.body || []).forEach((t) => $("spot-body").append(el("p", null, t)));
+    (C.spotlight.body || []).forEach((t) => $("spot-body").append(elr("p", null, t)));
     $("spotlight").hidden = false;
   }
 
@@ -536,7 +553,7 @@ details[open] > summary::after { content: "\2212"; }
     $("terms").append(b);
   });
   if (termBtns.length) $("terms-hint").hidden = false;
-  if (U.summative) { const p = el("p"); p.append(el("span", "k", "The summative: "), document.createTextNode(U.summative)); $("unit-meta").append(p); }
+  if (U.summative) { const p = el("p"); p.append(el("span", "k", "The summative: ")); rich(p, U.summative); $("unit-meta").append(p); }
   if (U.next) { const p = el("p"); p.append(el("span", "k", "Next: "), document.createTextNode(U.next)); $("unit-meta").append(p); }
 
   // Footer
@@ -586,7 +603,7 @@ details[open] > summary::after { content: "\2212"; }
         body.append(m);
       }
     }
-    if (it.note) body.append(el("p", "row-note", it.note));
+    if (it.note) body.append(elr("p", "row-note", it.note));
     row.append(dateCol, body);
     return row;
   }
@@ -642,7 +659,9 @@ details[open] > summary::after { content: "\2212"; }
         const w = new Date(x.sortKey);
         const rel = diff(w) <= 1 ? relative(w) : null;
         if (rel) line.append(el("b", null, rel + ": "));
-        line.append(document.createTextNode(x.it.title + " · " + (typeLabel[x.it.type] || x.it.type).toLowerCase() + whenText(x)));
+        line.append(document.createTextNode(x.it.title + " · "));
+        rich(line, (typeLabel[x.it.type] || x.it.type).toLowerCase());
+        line.append(document.createTextNode(whenText(x)));
         box.append(line);
       });
     } else if (graded.length) {
@@ -704,7 +723,7 @@ details[open] > summary::after { content: "\2212"; }
     const head = el("div", "head");
     head.append(el("span", "eyebrow", weekLabel(day(p.week))));
     if (isNew(p.added)) head.append(newPill());
-    t.append(head, el("h3", null, p.title), el("p", null, p.text));
+    t.append(head, el("h3", null, p.title), elr("p", null, p.text));
     if (photos.length) t.append(el("p", "post-cap", "Photo: " + photos[0].caption + (photos.length > 1 ? ". Swipe for " + (photos.length - 1) + " more." : "")));
     art.append(t);
     if (photos.length > 1) {
@@ -746,7 +765,7 @@ details[open] > summary::after { content: "\2212"; }
   C.reminders.forEach((r, i) => {
     const d = el("details");
     d.id = "faq-" + i;
-    d.append(el("summary", null, r.title), el("p", null, r.body));
+    d.append(el("summary", null, r.title), elr("p", null, r.body));
     $("faq").append(d);
   });
 

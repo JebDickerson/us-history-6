@@ -28,7 +28,7 @@ window.CLASS = {
   pretendToday: null,
 
   // The day of the most recent update. Shown at the top of the page.
-  updated: "2026-12-04",
+  updated: "2026-12-11",
 
   // The year's units, in order. Shown as the route across the top.
   units: ["Geography", "Indigenous Americans", "European Exploration", "Colonial America",
@@ -66,30 +66,29 @@ window.CLASS = {
     ],
     // What the unit's major summative looks like. null hides the line.
     summative: "Mystery Colony. Working with a partner, students study an evidence file about a mystery colony and use clues about its geography, economy, and daily life to figure out which colonial region it belongs to, backing up their answer with evidence.",
-    next: "Unit 5, Revolution."
+    next: "Unit 5, Revolution, starts after winter break."
   },
 
   // Optional "Heads up" card right under This week. Use it when something needs real
   // emphasis; set to null when there's nothing to feature.
   spotlight: {
-    title: "Why the Socratic Seminar matters",
+    title: "Parent volunteers needed: Finance Park",
     body: [
-      "This is a vital week. The Socratic Seminar (Wednesday 12/9 for A Day, Thursday 12/10 for B Day) only works as a collaborative conversation, so I really need every student in class that day.",
-      "All unit, we've looked at the colonies through the lens of success and failure, but with nuance: every colony succeeded in some ways and fell short in others, and someone always paid a price.",
-      "The seminar is students' chance to demonstrate their understanding while engaging in a thoughtful, academic conversation. It's a powerful assessment, but it only works if students are present and well prepared."
-    ]
+      "When we return from winter break, we're going on a field trip the first week of January, and we're short parent volunteers. It's a unique trip, and it does take a bit of effort from volunteers, but it's important for students to have the chance to experience Finance Park. If you're willing and able, it would be a great help."
+    ],
+    link: { text: "Field trip details and sign-up", url: "https://app.smore.com/n/z57eh" }
   },
 
   // The "This week" block at the top. Keep each to a sentence.
   thisWeek: {
-    learning: "We are coming to the end of our Colonial America unit. The next week and a half will have us finishing up all summatives, and our unit will end in line with the start of winter break.",
+    learning: "We're finishing Unit 4. Mystery Colony practice leads into our end-of-unit major summative, which wraps up the unit so we come back from winter break with a clean slate, ready to start Unit 5.",
     // The thinking move we're leaning on right now. Must match a name in thinkingMoves below.
     thinking: "Uncovering Complexity & Going Deeply",
     thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",
     // Which of the move's two poster questions to suggest (optional; defaults to the first).
     thinkingAsk: "In what ways was your colony successful, and who benefited?",
     // One thing families can do. null if there's nothing this week.
-    todo: "Please check that your student has finished the Colonial Regions Chart and has read and thoroughly marked up the evidence file for their assigned colony. Both are due on our first meeting together this week, count as a formative, and are their prep for the Socratic Seminar."
+    todo: "Sketchbooks are due on the day of the Mystery Colony major summative. Please make sure your student has pages 17 through 21 complete: thorough, organized, and neat."
   },
 
   // Dates. Once a date passes it moves to "Past dates" on its own.
@@ -115,9 +114,6 @@ window.CLASS = {
     { type: "formative", title: "Colonial Regions Chart + evidence file markup due",
       note: "The completed chart and a thorough markup of the evidence file for their assigned colony. Together they count as a formative.",
       a: "2026-12-07", b: "2026-12-08", added: "2026-12-04" },
-    { type: "minor", title: "Map quiz",
-      note: "Now a map quiz on our last class day before winter break.",
-      a: "2026-12-17", b: "2026-12-18", was: { a: "2026-12-11", b: "2026-12-14" }, added: "2026-11-14" },
     { type: "formative", title: "Mystery Colony practice",
       a: "2026-12-11", b: "2026-12-14", was: { a: "2026-12-07", b: "2026-12-08" }, added: "2026-11-14" },
     { type: "summative", title: "Mystery Colony",
@@ -138,6 +134,21 @@ window.CLASS = {
   // The first photo is shown large; any others go in a row underneath.
   // The newest week shows in full; older weeks fold into "Earlier weeks."
   posts: [
+    {
+      week: "2026-12-07",
+      added: "2026-12-11",
+      title: "Our first Socratic Seminar",
+      text: "Our first Socratic Seminar went really well. We had a few hiccups along the way, but we made adjustments and students did great overall. Those who put in the time to prepare really made an impact.",
+      photos: [
+        { src: "photos/seminar-1.jpg", caption: "Making a claim in the fishbowl" },
+        { src: "photos/seminar-2.jpg", caption: "Moving the colony token along the failure-to-success line" },
+        { src: "photos/seminar-3.jpg", caption: "Evidence files and prep sheets on the table" },
+        { src: "photos/seminar-4.jpg", caption: "Round 2: make a claim, then show who benefited and who paid a price" },
+        { src: "photos/seminar-5.jpg", caption: "Seminar day, Santa hat optional" },
+        { src: "photos/seminar-6.jpg", caption: "The sign on the door seminar day" },
+        { src: "photos/seminar-7.jpg", caption: "The four seminar colonies" }
+      ]
+    },
     {
       week: "2026-11-30",
       added: "2026-12-05",

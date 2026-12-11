@@ -6,6 +6,10 @@ All content lives in `2026-27/data.js`. The page itself (`index.html`) rarely ch
 
 When Mr. Dickerson says "weekly update" (or similar), run the interview below, then make the update.
 
+**Keep it short.** He wants this to save him time. If his planning doc already has notes for
+the week, build the whole draft from it, send the preview, and ask only about real gaps, in a
+few lines. No long tables or option lists unless he asks.
+
 ## The interview
 
 Ask one question at a time, conversationally. Short answers, voice-to-text, and "same as last
@@ -62,9 +66,11 @@ week" or "skip" are all fine. Show the relevant current content from `data.js` w
 - Work on a branch named like `update-nov-16`, never directly on `main`. `main` is the live site.
 - Before publishing, show a short summary of what's changing and a working preview. Build one
   self-contained HTML file (inline `data.js` with photos as base64 data URIs, inline
-  `school-days.json` in place of the fetch, drop the visit counter, title "Class Page Draft")
-  and send it with SendUserFile (display "render"). Artifact links don't open for him. He isn't
-  a GitHub user; all review happens in chat.
+  `school-days.json` in place of the fetch, drop the visit counter, title "Class Page Draft"),
+  then open it in Playwright, click "Not sure", strip every <script>, and save the rendered HTML.
+  Send that static file with SendUserFile (display "render"); his viewer shows a blank page if
+  the content depends on scripts, and Artifact links don't open for him. He isn't a GitHub
+  user; all review happens in chat.
 - When he says "publish" or "yes", merge the branch into `main`, push, and delete the branch.
 
 ## After pushing

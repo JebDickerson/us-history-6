@@ -6,6 +6,10 @@ All content lives in `2026-27/data.js`. The page itself (`index.html`) rarely ch
 
 When Mr. Dickerson says "weekly update" (or similar), run the interview below, then make the update.
 
+**Keep it short.** He wants this to save him time. If his planning doc already has notes for
+the week, build the whole draft from it, send the preview, and ask only about real gaps, in a
+few lines. No long tables or option lists unless he asks.
+
 ## The interview
 
 Ask one question at a time, conversationally. Short answers, voice-to-text, and "same as last

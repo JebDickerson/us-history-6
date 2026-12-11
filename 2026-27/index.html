@@ -178,6 +178,7 @@ button { font: inherit; color: inherit; }
 .spotlight h2 { font-size: 1.3rem; }
 .spot-body { display: grid; gap: 10px; }
 .spot-body p { max-width: 62ch; }
+.spot-link { color: var(--pine-ink); font-weight: 700; text-underline-offset: 3px; justify-self: start; }
 
 /* Coming up */
 .list { background: var(--panel); border-radius: var(--radius); padding: 6px; display: grid; gap: 4px; }
@@ -527,6 +528,7 @@ details[open] > summary::after { content: "\2212"; }
   if (C.spotlight && C.spotlight.title) {
     $("spot-h").textContent = C.spotlight.title;
     (C.spotlight.body || []).forEach((t) => $("spot-body").append(elr("p", null, t)));
+    if (C.spotlight.link) { const a = el("a", "spot-link", C.spotlight.link.text + " \u2192"); a.href = C.spotlight.link.url; a.target = "_blank"; a.rel = "noopener"; $("spot-body").append(a); }
     $("spotlight").hidden = false;
   }
 

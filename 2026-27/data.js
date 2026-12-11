@@ -138,7 +138,16 @@ window.CLASS = {
       week: "2026-12-07",
       added: "2026-12-11",
       title: "Our first Socratic Seminar",
-      text: "Our first Socratic Seminar went really well. We had a few hiccups along the way, but we made adjustments and students did great overall. Those who put in the time to prepare really made an impact."
+      text: "Our first Socratic Seminar went really well. We had a few hiccups along the way, but we made adjustments and students did great overall. Those who put in the time to prepare really made an impact.",
+      photos: [
+        { src: "photos/seminar-1.jpg", caption: "Making a claim in the fishbowl" },
+        { src: "photos/seminar-2.jpg", caption: "Moving the colony token along the failure-to-success line" },
+        { src: "photos/seminar-3.jpg", caption: "Evidence files and prep sheets on the table" },
+        { src: "photos/seminar-4.jpg", caption: "Round 2: make a claim, then show who benefited and who paid a price" },
+        { src: "photos/seminar-5.jpg", caption: "Seminar day, Santa hat optional" },
+        { src: "photos/seminar-6.jpg", caption: "The sign on the door seminar day" },
+        { src: "photos/seminar-7.jpg", caption: "The four seminar colonies" }
+      ]
     },
     {
       week: "2026-11-30",

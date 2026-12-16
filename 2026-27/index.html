@@ -115,6 +115,10 @@ button { font: inherit; color: inherit; }
 .route-label { font-size: .88rem; }
 .route-label strong { font-weight: 700; }
 
+.title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.refresh { flex: none; display: inline-flex; align-items: center; gap: 6px; border: 0; cursor: pointer; background: var(--chip-bg); color: var(--ink-2); font-size: .8rem; font-weight: 600; padding: 6px 12px; border-radius: 99px; }
+.refresh svg { width: 15px; height: 15px; }
+.refresh:hover { color: var(--ink); }
 .daypick { display: grid; gap: 8px; align-content: start; }
 .dayrow { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 12px; }
 .todaybox { justify-items: center; text-align: center; margin-left: auto; }
@@ -289,10 +293,13 @@ details[open] > summary::after { content: "\2212"; }
 <body>
 <div class="wrap">
   <header class="top">
-    <div style="display:grid;gap:6px">
-      <h1>Mr. Dickerson's U.S. History Class</h1>
-      <p class="subtitle">WMMS &ndash; 6th Grade</p>
-      <p class="stamp"><span id="updated"></span><span class="whatsnew" id="whatsnew" hidden></span></p>
+    <div class="title-row">
+      <div style="display:grid;gap:6px;min-width:0">
+        <h1>Mr. Dickerson's U.S. History Class</h1>
+        <p class="subtitle">WMMS &ndash; 6th Grade</p>
+        <p class="stamp"><span id="updated"></span><span class="whatsnew" id="whatsnew" hidden></span></p>
+      </div>
+      <button type="button" class="refresh" id="refresh" aria-label="Refresh the page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Refresh</button>
     </div>
     <div class="route-wrap">
       <ol class="route" id="route" aria-label="Units this year"></ol>
@@ -398,7 +405,7 @@ details[open] > summary::after { content: "\2212"; }
   <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
 </div>
 
-<script src="data.js"></script>
+<script>document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');</script>
 <script>
 (function () {
   const C = window.CLASS;
@@ -775,6 +782,9 @@ details[open] > summary::after { content: "\2212"; }
   function openLb(ph) { $("lb-img").src = ph.src; $("lb-img").alt = ph.caption; $("lb-cap").textContent = ph.caption; lb.hidden = false; }
   lb.addEventListener("click", () => { lb.hidden = true; });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") lb.hidden = true; });
+
+  // ---- Refresh (home-screen apps have no pull-to-refresh) ----
+  $("refresh").addEventListener("click", () => { location.href = location.pathname + "?r=" + Date.now(); });
 
   // ---- Copy email ----
   $("copy").addEventListener("click", () => {

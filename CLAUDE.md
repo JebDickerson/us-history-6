@@ -65,7 +65,8 @@ week" or "skip" are all fine. Show the relevant current content from `data.js` w
   tap; if he sends colleagues' vocab slides, use their definitions and flag any you change.
 - Work on a branch named like `update-nov-16`, never directly on `main`. `main` is the live site.
 - Before publishing, show a short summary of what's changing and a working preview. Build one
-  self-contained HTML file (inline `data.js` with photos as base64 data URIs, inline
+  self-contained HTML file (inline `data.js` with photos as base64 data URIs, replacing the
+  `document.write` line that loads it; inline
   `school-days.json` in place of the fetch, drop the visit counter, title "Class Page Draft"),
   then open it in Playwright, click "Not sure", strip every <script>, and save the rendered HTML.
   Send that static file with SendUserFile (display "render"); his viewer shows a blank page if

@@ -319,7 +319,6 @@ details[open] > summary::after { content: "\2212"; }
     <div class="week-head"><h2 id="week-h">This week</h2></div>
     <div class="week-rows">
       <div class="week-row"><span class="k">Learning</span><p id="learning"></p></div>
-      <div class="week-row think" id="think-row" hidden><span class="k">Thinking</span><div id="thinking" class="think-move"></div></div>
       <div class="week-row"><span class="k">Assessments</span><div id="assess" class="assess"></div></div>
       <div class="week-row todo" id="todo-row"><span class="k">Do this</span><p id="todo"></p></div>
     </div>
@@ -499,7 +498,7 @@ details[open] > summary::after { content: "\2212"; }
   const tmIcon = (m) => { const d = el("span", "tm-icon"); d.style.background = m.color; d.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[m.icon] || "") + "</svg>"; return d; };
   const moves = C.thinkingMoves || [];
   const focus = moves.find((m) => m.name === C.thisWeek.thinking);
-  if (focus) {
+  if (focus && $("thinking")) {
     const box = $("thinking");
     const txt = el("div");
     txt.append(el("b", null, focus.name + ". "), document.createTextNode(C.thisWeek.thinkingNote || ""));

@@ -28,7 +28,7 @@ window.CLASS = {
   pretendToday: null,
 
   // The day of the most recent update. Shown at the top of the page.
-  updated: "2026-12-11",
+  updated: "2026-12-18",
 
   // The year's units, in order. Shown as the route across the top.
   units: ["Geography", "Indigenous Americans", "European Exploration", "Colonial America",
@@ -81,14 +81,14 @@ window.CLASS = {
 
   // The "This week" block at the top. Keep each to a sentence.
   thisWeek: {
-    learning: "We're finishing Unit 4. Mystery Colony practice leads into our end-of-unit major summative, which wraps up the unit so we come back from winter break with a clean slate, ready to start Unit 5.",
+    learning: "We wrapped up Unit 4 with our Socratic Seminar, leading into the Mystery Colony major summative. That finishes the unit, so we'll start Unit 5 with a clean slate in January.",
     // The thinking move we're leaning on right now. Must match a name in thinkingMoves below.
     thinking: "Uncovering Complexity & Going Deeply",
     thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",
     // Which of the move's two poster questions to suggest (optional; defaults to the first).
     thinkingAsk: "In what ways was your colony successful, and who benefited?",
     // One thing families can do. null if there's nothing this week.
-    todo: "Sketchbooks are due on the day of the Mystery Colony major summative. Please make sure your student has pages 17 through 21 complete: thorough, organized, and neat."
+    todo: null
   },
 
   // Dates. Once a date passes it moves to "Past dates" on its own.
@@ -134,6 +134,12 @@ window.CLASS = {
   // The first photo is shown large; any others go in a row underneath.
   // The newest week shows in full; older weeks fold into "Earlier weeks."
   posts: [
+    {
+      week: "2026-12-14",
+      added: "2026-12-18",
+      title: "Slime to finish the year",
+      text: "We had nothing planned for our last two class days, and I'd had a big question mark on the calendar for a couple of weeks, so I decided we'd make slime. It was utter mayhem and chaos at times, but every student seemed to really enjoy it, and it was a great way to finish off the year. Thank you, too, for all the special holiday gifts your students shared with me. I'm truly grateful."
+    },
     {
       week: "2026-12-07",
       added: "2026-12-11",

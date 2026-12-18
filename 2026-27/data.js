@@ -75,7 +75,7 @@ window.CLASS = {
     label: "From Mr. Dickerson",
     title: "Thank you",
     body: [
-      "As we head into winter break, I want to say thank you. Thank you for the thoughtful holiday gifts your students shared with me. They meant more than you know.",
+      "As we head into winter break, I want to say thank you for the thoughtful holiday gifts your students shared with me. While they are certainly not necessary, and I would never want anyone feeling any pressure, they are very thoughtful and so appreciated.",
       "And thank you for the support you give at home: getting students to class, checking in on their work, and talking with them about what they're learning. It makes a real difference in our classroom, and I'm grateful to be teaching your kids.",
       "Have a restful, happy break, and I'll see everyone in January."
     ]

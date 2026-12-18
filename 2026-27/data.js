@@ -72,11 +72,13 @@ window.CLASS = {
   // Optional "Heads up" card right under This week. Use it when something needs real
   // emphasis; set to null when there's nothing to feature.
   spotlight: {
-    title: "Parent volunteers needed: Finance Park",
+    label: "From Mr. Dickerson",
+    title: "Thank you",
     body: [
-      "When we return from winter break, we're going on a field trip the first week of January, and we're short parent volunteers. It's a unique trip, and it does take a bit of effort from volunteers, but it's important for students to have the chance to experience Finance Park. If you're willing and able, it would be a great help."
-    ],
-    link: { text: "Field trip details and sign-up", url: "https://app.smore.com/n/z57eh" }
+      "As we head into winter break, I want to say thank you. Thank you for the thoughtful holiday gifts your students shared with me. They meant more than you know.",
+      "And thank you for the support you give at home: getting students to class, checking in on their work, and talking with them about what they're learning. It makes a real difference in our classroom, and I'm grateful to be teaching your kids.",
+      "Have a restful, happy break, and I'll see everyone in January."
+    ]
   },
 
   // The "This week" block at the top. Keep each to a sentence.
@@ -138,7 +140,7 @@ window.CLASS = {
       week: "2026-12-14",
       added: "2026-12-18",
       title: "Slime to finish the year",
-      text: "We had nothing planned for our last two class days, and I'd had a big question mark on the calendar for a couple of weeks, so I decided we'd make slime. It was utter mayhem and chaos at times, but every student seemed to really enjoy it, and it was a great way to finish off the year. Thank you, too, for all the special holiday gifts your students shared with me. I'm truly grateful.",
+      text: "We had nothing planned for our last two class days, and I'd had a big question mark on the calendar for a couple of weeks, so I decided we'd make slime. It was utter mayhem and chaos at times, but every student seemed to really enjoy it, and it was a great way to finish off the year.",
       photos: [
         { src: "photos/slime-1.jpg", caption: "Slime day, in full swing" },
         { src: "photos/slime-2.jpg", caption: "How far can it stretch?" },

@@ -28,7 +28,7 @@ window.CLASS = {
   pretendToday: null,
 
   // The day of the most recent update. Shown at the top of the page.
-  updated: "2026-12-11",
+  updated: "2026-12-18",
 
   // The year's units, in order. Shown as the route across the top.
   units: ["Geography", "Indigenous Americans", "European Exploration", "Colonial America",
@@ -72,23 +72,25 @@ window.CLASS = {
   // Optional "Heads up" card right under This week. Use it when something needs real
   // emphasis; set to null when there's nothing to feature.
   spotlight: {
-    title: "Parent volunteers needed: Finance Park",
+    label: "From Mr. Dickerson",
+    title: "Thank you",
     body: [
-      "When we return from winter break, we're going on a field trip the first week of January, and we're short parent volunteers. It's a unique trip, and it does take a bit of effort from volunteers, but it's important for students to have the chance to experience Finance Park. If you're willing and able, it would be a great help."
-    ],
-    link: { text: "Field trip details and sign-up", url: "https://app.smore.com/n/z57eh" }
+      "As we head into winter break, I want to say thank you for the thoughtful holiday gifts your students shared with me. While they are certainly not necessary, and I would never want anyone feeling any pressure, they are very thoughtful and so appreciated.",
+      "And thank you for the support you give at home: getting students to class, checking in on their work, and talking with them about what they're learning. It makes a real difference in our classroom, and I'm grateful to be teaching your kids.",
+      "Have a restful, happy break, and I'll see everyone in January."
+    ]
   },
 
   // The "This week" block at the top. Keep each to a sentence.
   thisWeek: {
-    learning: "We're finishing Unit 4. Mystery Colony practice leads into our end-of-unit major summative, which wraps up the unit so we come back from winter break with a clean slate, ready to start Unit 5.",
+    learning: "We wrapped up Unit 4 with our Socratic Seminar, leading into the Mystery Colony major summative. That finishes the unit, so we'll start Unit 5 with a clean slate in January.",
     // The thinking move we're leaning on right now. Must match a name in thinkingMoves below.
     thinking: "Uncovering Complexity & Going Deeply",
     thinkingNote: "Looking past \"success or failure\" to see how every colony did both, and who paid the price for each success.",
     // Which of the move's two poster questions to suggest (optional; defaults to the first).
     thinkingAsk: "In what ways was your colony successful, and who benefited?",
     // One thing families can do. null if there's nothing this week.
-    todo: "Sketchbooks are due on the day of the Mystery Colony major summative. Please make sure your student has pages 17 through 21 complete: thorough, organized, and neat."
+    todo: null
   },
 
   // Dates. Once a date passes it moves to "Past dates" on its own.
@@ -134,6 +136,21 @@ window.CLASS = {
   // The first photo is shown large; any others go in a row underneath.
   // The newest week shows in full; older weeks fold into "Earlier weeks."
   posts: [
+    {
+      week: "2026-12-14",
+      added: "2026-12-18",
+      title: "Slime to finish the year",
+      text: "We had nothing planned for our last two class days, and I'd had a big question mark on the calendar for a couple of weeks, so I decided we'd make slime. It was utter mayhem and chaos at times, but every student seemed to really enjoy it, and it was a great way to finish off the year.",
+      photos: [
+        { src: "photos/slime-1.jpg", caption: "Slime day, in full swing" },
+        { src: "photos/slime-2.jpg", caption: "How far can it stretch?" },
+        { src: "photos/slime-3.jpg", caption: "Finished slime" },
+        { src: "photos/slime-4.jpg", caption: "Mid-mayhem" },
+        { src: "photos/slime-5.jpg", caption: "Santa hat optional, again" },
+        { src: "photos/slime-6.jpg", caption: "Getting started" },
+        { src: "photos/slime-7.jpg", caption: "The whiteboard by the end of the last day" }
+      ]
+    },
     {
       week: "2026-12-07",
       added: "2026-12-11",

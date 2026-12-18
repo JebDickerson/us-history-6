@@ -332,7 +332,7 @@ details[open] > summary::after { content: "\2212"; }
   </section>
 
   <section class="spotlight" id="spotlight" aria-labelledby="spot-h" hidden>
-    <span class="eyebrow">Heads up</span>
+    <span class="eyebrow" id="spot-label">Heads up</span>
     <h2 id="spot-h"></h2>
     <div id="spot-body" class="spot-body"></div>
   </section>
@@ -533,6 +533,7 @@ details[open] > summary::after { content: "\2212"; }
   // Heads up card
   if (C.spotlight && C.spotlight.title) {
     $("spot-h").textContent = C.spotlight.title;
+    if (C.spotlight.label) $("spot-label").textContent = C.spotlight.label;
     (C.spotlight.body || []).forEach((t) => $("spot-body").append(elr("p", null, t)));
     if (C.spotlight.link) { const a = el("a", "spot-link", C.spotlight.link.text + " \u2192"); a.href = C.spotlight.link.url; a.target = "_blank"; a.rel = "noopener"; $("spot-body").append(a); }
     $("spotlight").hidden = false;

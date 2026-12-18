@@ -138,7 +138,16 @@ window.CLASS = {
       week: "2026-12-14",
       added: "2026-12-18",
       title: "Slime to finish the year",
-      text: "We had nothing planned for our last two class days, and I'd had a big question mark on the calendar for a couple of weeks, so I decided we'd make slime. It was utter mayhem and chaos at times, but every student seemed to really enjoy it, and it was a great way to finish off the year. Thank you, too, for all the special holiday gifts your students shared with me. I'm truly grateful."
+      text: "We had nothing planned for our last two class days, and I'd had a big question mark on the calendar for a couple of weeks, so I decided we'd make slime. It was utter mayhem and chaos at times, but every student seemed to really enjoy it, and it was a great way to finish off the year. Thank you, too, for all the special holiday gifts your students shared with me. I'm truly grateful.",
+      photos: [
+        { src: "photos/slime-1.jpg", caption: "Slime day, in full swing" },
+        { src: "photos/slime-2.jpg", caption: "How far can it stretch?" },
+        { src: "photos/slime-3.jpg", caption: "Finished slime" },
+        { src: "photos/slime-4.jpg", caption: "Mid-mayhem" },
+        { src: "photos/slime-5.jpg", caption: "Santa hat optional, again" },
+        { src: "photos/slime-6.jpg", caption: "Getting started" },
+        { src: "photos/slime-7.jpg", caption: "The whiteboard by the end of the last day" }
+      ]
     },
     {
       week: "2026-12-07",
